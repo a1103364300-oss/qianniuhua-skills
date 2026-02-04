@@ -1,0 +1,52 @@
+{
+  "system": {
+    "name": "牵牛花",
+    "url": "https://qnh.meituan.com",
+    "tenant": "沪闪便利总部（租户ID:1002885）",
+    "user": "YHDyy007"
+  },
+  "routes": {
+    "首页": {
+      "path": "#/data/home/new",
+      "description": "数据概览，显示订单、销售、客单价等核心指标"
+    },
+    "财务总览": {
+      "path": "#/finance/overview",
+      "description": "本月实收、应收、毛利、毛利率，门店毛利排行",
+      "fields": ["本月实收", "本月应收", "本月毛利", "本月毛利率", "门店毛利排行"]
+    },
+    "商品": {
+      "path": "#/goods",
+      "submenus": ["商品资料", "商品主档", "门店商品", "渠道商品", "商品类目", "店内分类"]
+    },
+    "库存": {
+      "path": "#/stock",
+      "submenus": []
+    },
+    "采购": {
+      "path": "#/purchase",
+      "submenus": []
+    },
+    "订单": {
+      "path": "#/order",
+      "submenus": []
+    },
+    "财务": {
+      "path": "#/finance",
+      "submenus": ["对账管理", "采购账单", "预付款单", "牵牛花账单", "渠道销售账单", "批发销售账单", "销售抽佣账单", "发票管理", "销项票管理", "台账管理", "线下台账"]
+    },
+    "数据": {
+      "path": "#/data",
+      "submenus": []
+    },
+    "设置": {
+      "path": "#/setting",
+      "submenus": []
+    }
+  },
+  "exploring": {
+    "tested": ["#/finance/overview"],
+    "pending": ["#/finance/grossProfit", "#/finance/cost", "#/data/report"]
+  },
+  "lastUpdate": "2026-02-02T20:56:00+08:00"
+}
